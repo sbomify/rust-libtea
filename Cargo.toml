@@ -1,0 +1,49 @@
+[package]
+name = "libtea"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Async Rust client for the Transparency Exchange API (TEA) 1.0.0"
+license = "Apache-2.0"
+repository = "https://github.com/sbomify/rust-libtea"
+documentation = "https://docs.rs/libtea"
+readme = "README.md"
+keywords = ["tea", "sbom", "cyclonedx", "transparency", "supply-chain"]
+categories = ["api-bindings", "web-programming::http-client"]
+exclude = [".github/", "deny.toml", "rustfmt.toml", "CLAUDE.md"]
+
+[dependencies]
+base64 = "0.22"
+blake2 = "0.10"
+blake3 = "1.8"
+jiff = { version = "1.1", default-features = false, features = ["std", "serde"] }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+hex = "0.4"
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "http2", "charset", "query", "form", "gzip", "stream"] }
+semver = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha1 = "0.10"
+sha2 = "0.10"
+sha3 = "0.10"
+subtle = "2.6"
+thiserror = "2.0"
+tokio = { version = "1.40", features = ["fs", "io-util", "net", "sync", "time"] }
+tracing = "0.1"
+url = "2.5"
+uuid = { version = "1.10", features = ["serde"] }
+
+[dev-dependencies]
+tempfile = "3.13"
+tokio = { version = "1.40", features = ["macros", "rt-multi-thread"] }
+wiremock = "0.6"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+doc_markdown = "allow"
