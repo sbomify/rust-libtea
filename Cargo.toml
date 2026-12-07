@@ -13,8 +13,8 @@ categories = ["api-bindings", "web-programming::http-client"]
 exclude = [".github/", "deny.toml", "rustfmt.toml", "CLAUDE.md"]
 
 [dependencies]
-base64 = "0.22"
-blake2 = "0.10"
+base64 = "0.23"
+blake2 = "0.11"
 blake3 = "1.8"
 jiff = { version = "1.1", default-features = false, features = ["std", "serde"] }
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
@@ -23,9 +23,9 @@ reqwest = { version = "0.13", default-features = false, features = ["rustls", "h
 semver = "1.0"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-sha1 = "0.10"
-sha2 = "0.10"
-sha3 = "0.10"
+sha1 = "0.11"
+sha2 = "0.11"
+sha3 = "0.12"
 subtle = "2.6"
 thiserror = "2.0"
 tokio = { version = "1.40", features = ["fs", "io-util", "net", "sync", "time"] }
